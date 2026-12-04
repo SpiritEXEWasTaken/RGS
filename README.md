@@ -2,11 +2,11 @@
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Rust](https://img.shields.io/badge/Rust-1.80%2B-CE422B?logo=rust)
-![Mostly coded by Claude Code](https://img.shields.io/badge/mostly%20coded%20by-Claude%20Code-D97757)
+![AI-assisted](https://img.shields.io/badge/AI--assisted-Claude%20Code-D97757)
 ![Last commit](https://img.shields.io/github/last-commit/SpiritEXEWasTaken/RGS)
 
 > [!WARNING]
-> **Mostly coded by Claude Code.** This project was written mostly by an AI coding assistant and only lightly reviewed by a human. It is server software that holds accounts and game data, so read the code, test it in a sandbox and keep backups before you run it for real players.
+> **AI-assisted.** This project was written with an AI coding assistant and only lightly reviewed by a human. It is server software that holds accounts and game data, so read the code, test it in a sandbox and keep backups before you run it for real players.
 
 A self-hostable backend for multiplayer games: accounts with optional 2FA (required for admins), cloud saves,
 lobbies, real-time rooms, moderation, and an admin panel. It's an alternative to hosted
